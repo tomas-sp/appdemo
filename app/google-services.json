@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "508771832650",
+    "project_id": "crashanalytics-cb14b",
+    "storage_bucket": "crashanalytics-cb14b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:508771832650:android:20f0dae74b70ee5340a7b3",
+        "android_client_info": {
+          "package_name": "com.example.shopdemo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAlCcDzLzpOfO96aj-dfOkl9_QMrBaPcdA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
